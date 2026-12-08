@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookStore</title>
+        <link rel="icon" type="image/png" href="https://static.vecteezy.com/system/resources/previews/063/195/381/non_2x/yellow-book-icon-png.png">
+
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+</head>
+<body>
+
+    <main class="home">
+
+        <div class="background"></div>
+
+        <header class="upper">
+
+            <a href="#" class="logo">
+                <i class="fa-brands fa-storybook"></i>
+            </a>
+
+            <nav class="services">
+                <a href="#books">Books</a>
+                <a href="#authors">Authors</a>
+                <a href="#categories">Categories</a>
+                <a href="#newsletter">Discover</a>
+            </nav>
+
+            <div class="header-icons">
+                <a href="#books"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <button class="icon-btn" id="favorites-open">
+                    <i class="fa-regular fa-heart"></i>
+                    <span id="favorite-count">0</span>
+                </button>
+                <button class="icon-btn" id="cart-open">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="cart-count">0</span>
+                </button>
+            </div>
+
+        </header>
+
+        <section class="main-content">
+
+            <div class="big-title">
+                <span class="span">BOOKS <span class="min-span">Store</span></span>
+            </div>
+
+            <div class="center">
+                <img src="bookesore img.png" alt="Featured books">
+            </div>
+
+            <div class="center1">
+                <div class="collection">
+                    <h2>NEW BOOKS</h2>
+                    <h2>COLLECTION</h2>
+                </div>
+
+                <a href="#books" class="shop-btn">Explore Collection</a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <header class="shop-header">
+        <a href="#books" class="shop-logo">BOOK<span>STORE.</span></a>
+
+        <nav class="shop-nav">
+            <a href="#books">All Books</a>
+            <a href="#categories">Categories</a>
+            <a href="#authors">Authors</a>
+        </nav>
+
+        <div class="shop-actions">
+            <button id="favorites-open-2"><i class="fa-regular fa-heart"></i> Favorites</button>
+            <button id="cart-open-2"><i class="fa-solid fa-cart-shopping"></i> Cart</button>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="intro" id="books">
+            <div>
+                <p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
+                <h1>Find your next <span>great read.</span></h1>
+                <p class="intro-text">Explore books that inspire ideas, build knowledge and change perspectives.</p>
+            </div>
+
+            <div class="intro-label">
+                <span>BOOKS</span>
+                <strong>24+</strong>
+                <span>SELECTED TITLES</span>
+            </div>
+        </section>
+
+        <section class="catalog">
+
+            <div class="catalog-top">
+                <div>
+                    <p class="eyebrow">THE COLLECTION</p>
+                    <h2>Explore <span>Books</span></h2>
+                </div>
+
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="search" placeholder="Search books or authors...">
+                </div>
+            </div>
+
+            <div class="filter-list">
+                <button class="filter-btn active" data-filter="all">All Books</button>
+                <button class="filter-btn" data-filter="psychology">Psychology</button>
+                <button class="filter-btn" data-filter="business">Business</button>
+                <button class="filter-btn" data-filter="philosophy">Philosophy</button>
+                <button class="filter-btn" data-filter="fiction">Fiction</button>
+                <button class="filter-btn" data-filter="science">Science</button>
+                <button class="filter-btn" data-filter="history">History</button>
+                <button class="filter-btn" data-filter="technology">Technology</button>
+                <button class="filter-btn" data-filter="biography">Biography</button>
+            </div>
+
+            <div class="book-grid" id="book-grid">
+
+                <article class="book-card" data-category="psychology" data-title="The 48 Laws of Power" data-author="Robert Greene" data-price="22">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9780140280197-L.jpg" alt="The 48 Laws of Power">
+                        <span class="book-category">Psychology</span>
+                    </div>
+                    <div class="book-info">
+                        <p>Robert Greene</p>
+                        <h3>The 48 Laws of Power</h3>
+                        <div class="book-bottom"><strong>$22.00</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="psychology" data-title="Atomic Habits" data-author="James Clear" data-price="18.5">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg" alt="Atomic Habits">
+                        <span class="book-category">Psychology</span>
+                    </div>
+                    <div class="book-info">
+                        <p>James Clear</p>
+                        <h3>Atomic Habits</h3>
+                        <div class="book-bottom"><strong>$18.50</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="psychology" data-title="How to Win Friends and Influence People" data-author="Dale Carnegie" data-price="16">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9780671027032-L.jpg" alt="How to Win Friends and Influence People">
+                        <span class="book-category">Psychology</span>
+                    </div>
+                    <div class="book-info">
+                        <p>Dale Carnegie</p>
+                        <h3>How to Win Friends and Influence People</h3>
+                        <div class="book-bottom"><strong>$16.00</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="business" data-title="Rich Dad Poor Dad" data-author="Robert Kiyosaki" data-price="17">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9781612680194-L.jpg" alt="Rich Dad Poor Dad">
+                        <span class="book-category">Business</span>
+                    </div>
+                    <div class="book-info">
+                        <p>Robert Kiyosaki</p>
+                        <h3>Rich Dad Poor Dad</h3>
+                        <div class="book-bottom"><strong>$17.00</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="business" data-title="The Psychology of Money" data-author="Morgan Housel" data-price="19">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9780857197689-L.jpg" alt="The Psychology of Money">
+                        <span class="book-category">Business</span>
+                    </div>
+                    <div class="book-info">
+                        <p>Morgan Housel</p>
+                        <h3>The Psychology of Money</h3>
+                        <div class="book-bottom"><strong>$19.00</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="business" data-title="Deep Work" data-author="Cal Newport" data-price="18">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9781455586691-L.jpg" alt="Deep Work">
+                        <span class="book-category">Business</span>
+                    </div>
+                    <div class="book-info">
+                        <p>Cal Newport</p>
+                        <h3>Deep Work</h3>
+                        <div class="book-bottom"><strong>$18.00</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="philosophy" data-title="The Art of War" data-author="Sun Tzu" data-price="13">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9781590302255-L.jpg" alt="The Art of War">
+                        <span class="book-category">Philosophy</span>
+                    </div>
+                    <div class="book-info">
+                        <p>Sun Tzu</p>
+                        <h3>The Art of War</h3>
+                        <div class="book-bottom"><strong>$13.00</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="philosophy" data-title="Meditations" data-author="Marcus Aurelius" data-price="15">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9780812968255-L.jpg" alt="Meditations">
+                        <span class="book-category">Philosophy</span>
+                    </div>
+                    <div class="book-info">
+                        <p>Marcus Aurelius</p>
+                        <h3>Meditations</h3>
+                        <div class="book-bottom"><strong>$15.00</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="philosophy" data-title="Man's Search for Meaning" data-author="Viktor Frankl" data-price="16">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9780807014295-L.jpg" alt="Man's Search for Meaning">
+                        <span class="book-category">Philosophy</span>
+                    </div>
+                    <div class="book-info">
+                        <p>Viktor E. Frankl</p>
+                        <h3>Man's Search for Meaning</h3>
+                        <div class="book-bottom"><strong>$16.00</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="fiction" data-title="1984" data-author="George Orwell" data-price="13.5">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg" alt="1984">
+                        <span class="book-category">Fiction</span>
+                    </div>
+                    <div class="book-info">
+                        <p>George Orwell</p>
+                        <h3>1984</h3>
+                        <div class="book-bottom"><strong>$13.50</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="fiction" data-title="The Great Gatsby" data-author="F. Scott Fitzgerald" data-price="14.5">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg" alt="The Great Gatsby">
+                        <span class="book-category">Fiction</span>
+                    </div>
+                    <div class="book-info">
+                        <p>F. Scott Fitzgerald</p>
+                        <h3>The Great Gatsby</h3>
+                        <div class="book-bottom"><strong>$14.50</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="fiction" data-title="The Alchemist" data-author="Paulo Coelho" data-price="15">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9780061122415-L.jpg" alt="The Alchemist">
+                        <span class="book-category">Fiction</span>
+                    </div>
+                    <div class="book-info">
+                        <p>Paulo Coelho</p>
+                        <h3>The Alchemist</h3>
+                        <div class="book-bottom"><strong>$15.00</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="science" data-title="A Brief History of Time" data-author="Stephen Hawking" data-price="18">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9780553380163-L.jpg" alt="A Brief History of Time">
+                        <span class="book-category">Science</span>
+                    </div>
+                    <div class="book-info">
+                        <p>Stephen Hawking</p>
+                        <h3>A Brief History of Time</h3>
+                        <div class="book-bottom"><strong>$18.00</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="science" data-title="Cosmos" data-author="Carl Sagan" data-price="20">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9780345539434-L.jpg" alt="Cosmos">
+                        <span class="book-category">Science</span>
+                    </div>
+                    <div class="book-info">
+                        <p>Carl Sagan</p>
+                        <h3>Cosmos</h3>
+                        <div class="book-bottom"><strong>$20.00</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="science" data-title="The Selfish Gene" data-author="Richard Dawkins" data-price="17">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9780198788607-L.jpg" alt="The Selfish Gene">
+                        <span class="book-category">Science</span>
+                    </div>
+                    <div class="book-info">
+                        <p>Richard Dawkins</p>
+                        <h3>The Selfish Gene</h3>
+                        <div class="book-bottom"><strong>$17.00</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="history" data-title="Sapiens" data-author="Yuval Noah Harari" data-price="21">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9780062316097-L.jpg" alt="Sapiens">
+                        <span class="book-category">History</span>
+                    </div>
+                    <div class="book-info">
+                        <p>Yuval Noah Harari</p>
+                        <h3>Sapiens</h3>
+                        <div class="book-bottom"><strong>$21.00</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="history" data-title="Guns Germs and Steel" data-author="Jared Diamond" data-price="19">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9780393354324-L.jpg" alt="Guns, Germs, and Steel">
+                        <span class="book-category">History</span>
+                    </div>
+                    <div class="book-info">
+                        <p>Jared Diamond</p>
+                        <h3>Guns, Germs, and Steel</h3>
+                        <div class="book-bottom"><strong>$19.00</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="history" data-title="The Silk Roads" data-author="Peter Frankopan" data-price="20">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9781101912379-L.jpg" alt="The Silk Roads">
+                        <span class="book-category">History</span>
+                    </div>
+                    <div class="book-info">
+                        <p>Peter Frankopan</p>
+                        <h3>The Silk Roads</h3>
+                        <div class="book-bottom"><strong>$20.00</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="technology" data-title="Clean Code" data-author="Robert C. Martin" data-price="25">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg" alt="Clean Code">
+                        <span class="book-category">Technology</span>
+                    </div>
+                    <div class="book-info">
+                        <p>Robert C. Martin</p>
+                        <h3>Clean Code</h3>
+                        <div class="book-bottom"><strong>$25.00</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="technology" data-title="The Pragmatic Programmer" data-author="David Thomas" data-price="24">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9780135957059-L.jpg" alt="The Pragmatic Programmer">
+                        <span class="book-category">Technology</span>
+                    </div>
+                    <div class="book-info">
+                        <p>David Thomas</p>
+                        <h3>The Pragmatic Programmer</h3>
+                        <div class="book-bottom"><strong>$24.00</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="technology" data-title="Code" data-author="Charles Petzold" data-price="22">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9780735611313-L.jpg" alt="Code">
+                        <span class="book-category">Technology</span>
+                    </div>
+                    <div class="book-info">
+                        <p>Charles Petzold</p>
+                        <h3>Code</h3>
+                        <div class="book-bottom"><strong>$22.00</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="biography" data-title="Steve Jobs" data-author="Walter Isaacson" data-price="23">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9781451648539-L.jpg" alt="Steve Jobs">
+                        <span class="book-category">Biography</span>
+                    </div>
+                    <div class="book-info">
+                        <p>Walter Isaacson</p>
+                        <h3>Steve Jobs</h3>
+                        <div class="book-bottom"><strong>$23.00</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="biography" data-title="Long Walk to Freedom" data-author="Nelson Mandela" data-price="20">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9780316548182-L.jpg" alt="Long Walk to Freedom">
+                        <span class="book-category">Biography</span>
+                    </div>
+                    <div class="book-info">
+                        <p>Nelson Mandela</p>
+                        <h3>Long Walk to Freedom</h3>
+                        <div class="book-bottom"><strong>$20.00</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+                <article class="book-card" data-category="biography" data-title="Einstein His Life and Universe" data-author="Walter Isaacson" data-price="21">
+                    <div class="book-cover">
+                        <img src="https://covers.openlibrary.org/b/isbn/9780743264747-L.jpg" alt="Einstein: His Life and Universe">
+                        <span class="book-category">Biography</span>
+                    </div>
+                    <div class="book-info">
+                        <p>Walter Isaacson</p>
+                        <h3>Einstein: His Life and Universe</h3>
+                        <div class="book-bottom"><strong>$21.00</strong><button class="add-cart">Add to cart</button></div>
+                        <button class="favorite-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="no-results" id="no-results">No books found.</p>
+
+        </section>
+
+        <section class="categories-section" id="categories">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">FIND YOUR INTEREST</p>
+                    <h2>Book <span>Categories</span></h2>
+                </div>
+            </div>
+
+            <div class="category-grid">
+                <a href="#books" class="category-card" data-category-link="psychology">
+                    <i class="fa-solid fa-brain"></i>
+                    <h3>Psychology</h3>
+                    <span>Human mind and behavior</span>
+                </a>
+                <a href="#books" class="category-card" data-category-link="business">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <h3>Business</h3>
+                    <span>Money, work and success</span>
+                </a>
+                <a href="#books" class="category-card" data-category-link="philosophy">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    <h3>Philosophy</h3>
+                    <span>Ideas and deeper thinking</span>
+                </a>
+                <a href="#books" class="category-card" data-category-link="fiction">
+                    <i class="fa-solid fa-book-open"></i>
+                    <h3>Fiction</h3>
+                    <span>Stories and imagination</span>
+                </a>
+                <a href="#books" class="category-card" data-category-link="science">
+                    <i class="fa-solid fa-atom"></i>
+                    <h3>Science</h3>
+                    <span>Discover how the world works</span>
+                </a>
+                <a href="#books" class="category-card" data-category-link="history">
+                    <i class="fa-solid fa-landmark"></i>
+                    <h3>History</h3>
+                    <span>Explore the past</span>
+                </a>
+                <a href="#books" class="category-card" data-category-link="technology">
+                    <i class="fa-solid fa-microchip"></i>
+                    <h3>Technology</h3>
+                    <span>Programming and innovation</span>
+                </a>
+                <a href="#books" class="category-card" data-category-link="biography">
+                    <i class="fa-solid fa-user"></i>
+                    <h3>Biography</h3>
+                    <span>Lives of remarkable people</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="authors-section" id="authors">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">THE MINDS BEHIND THE BOOKS</p>
+                    <h2>Featured <span>Authors</span></h2>
+                </div>
+            </div>
+
+            <div class="authors-grid">
+                <div class="author-card">
+                    <div class="author-avatar">RG</div>
+                    <h3>Robert Greene</h3>
+                    <p>Power, strategy and human behavior</p>
+                </div>
+                <div class="author-card">
+                    <div class="author-avatar">JC</div>
+                    <h3>James Clear</h3>
+                    <p>Habits and personal development</p>
+                </div>
+                <div class="author-card">
+                    <div class="author-avatar">MC</div>
+                    <h3>Marcus Aurelius</h3>
+                    <p>Stoicism and philosophy</p>
+                </div>
+                <div class="author-card">
+                    <div class="author-avatar">WH</div>
+                    <h3>Walter Isaacson</h3>
+                    <p>Biography and innovation</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter" id="newsletter">
+            <div>
+                <p class="eyebrow">STAY IN THE STORY</p>
+                <h2>Ideas worth <span>reading.</span></h2>
+                <p>Get updates about new books and collections.</p>
+            </div>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit">Subscribe <i class="fa-solid fa-arrow-right"></i></button>
+            </form>
+            <p class="newsletter-message" id="newsletter-message"></p>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <a href="#" class="shop-logo">BOOK<span>STORE.</span></a>
+        <p>Read more. Think deeper. Discover something new.</p>
+        <span>© 2026 BookStore. All rights reserved.</span>
+    </footer>
+
+    <div class="side-panel" id="cart-panel">
+        <div class="panel-header">
+            <h2>Your Cart</h2>
+            <button class="panel-close" id="cart-close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <p class="panel-count">Books in cart: <strong id="cart-total">0</strong></p>
+        <div class="panel-content" id="cart-content">
+            <p>Your cart is empty.</p>
+        </div>
+        <button class="panel-action" id="cart-clear">Clear Cart</button>
+    </div>
+
+    <div class="side-panel" id="favorites-panel">
+        <div class="panel-header">
+            <h2>Favorites</h2>
+            <button class="panel-close" id="favorites-close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <p class="panel-count">Saved books: <strong id="favorite-total">0</strong></p>
+        <div class="panel-content" id="favorites-content">
+            <p>No favorite books yet.</p>
+        </div>
+        <button class="panel-action" id="favorites-clear">Clear Favorites</button>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="srcipt.js"></script>
+</body>
+</html>
